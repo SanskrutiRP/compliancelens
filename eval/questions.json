@@ -1,0 +1,37 @@
+[
+    {
+      "id": "q01",
+      "question": "What is included in net worth computation for Payment Aggregator purposes, and what must be deducted?",
+      "expected_answer": "Net worth follows the Master Directions on Authorisation to operate a Payment System and also includes compulsorily convertible preference shares (cumulative or non-cumulative) whose shareholder agreements prohibit withdrawal of capital at any time; Deferred Tax Assets must be deducted.",
+      "source_doc": "rbi_md_pa_2025_updated_2026.pdf",
+      "section_or_page": "Chapter II, Section 6(c)"
+    },
+    {
+      "id": "q02",
+      "question": "Within how many days must a regulated financial-sector entity apply for PA authorisation after receiving a No Objection Certificate (NOC)?",
+      "expected_answer": "Within 45 days of obtaining the NOC.",
+      "source_doc": "rbi_md_pa_2025_updated_2026.pdf",
+      "section_or_page": "Chapter II, Section 5(b)"
+    },
+    {
+      "id": "q03",
+      "question": "Does registering or modifying or withdrawing an e-mandate require Additional Factor of Authentication (AFA)?",
+      "expected_answer": "Yes. Under the Digital Payments – E-mandate Framework, 2026, registration of an e-mandate as well as any modification in or withdrawal of an existing e-mandate requires AFA validation by the issuer.",
+      "source_doc": "rbi_emandate_framework_2026.pdf",
+      "section_or_page": "Registration and revocation of E-Mandate (a) & (e)"
+    },
+    {
+      "id": "q04",
+      "question": "How often can a user perform a 'Port Mandate' operation under NPCI's UPI Autopay enhancement circular?",
+      "expected_answer": "Only once in a rolling 90-day period, and it must be strictly user-driven from the mandate details page fetched via View Mandate.",
+      "source_doc": "npci_upi_oc_223_2025_26.pdf",
+      "section_or_page": "Section 1 (Payer PSP banks/UPI apps)"
+    },
+    {
+      "id": "q05",
+      "question": "Under NPCI/UPI/OC-223/2025-26, what must a Payee PSP generate for every merchant on UPI Autopay mandates with purpose code 'AZ'?",
+      "expected_answer": "A standardized unique Merchant Identifier Code (MIC).",
+      "source_doc": "npci_upi_oc_223_2025_26.pdf",
+      "section_or_page": "Section 2 (Payee PSPs)"
+    }
+  ]
